@@ -264,5 +264,19 @@
    "youtube": 206,
    "soop": 67
   }
+ },
+ "2026-11-30": {
+  "total_people": 642,
+  "total_channels": 1555,
+  "n_50k": 33,
+  "n_30k": 65,
+  "n_10k": 169,
+  "n_1k": 517,
+  "sum_followers": 10098166,
+  "platforms": {
+   "chzzk": 366,
+   "soop": 69,
+   "youtube": 207
+  }
  }
 }
