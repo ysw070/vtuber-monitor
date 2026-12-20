@@ -4006,8 +4006,8 @@
    "종합게임"
   ],
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-18",
-  "seen_days": 7
+  "last_seen": "2026-12-20",
+  "seen_days": 8
  },
  "d4a790246202e97cfd90a193e17ebcb1": {
   "name": "겜나나",
@@ -9018,8 +9018,8 @@
    "좀비"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-07",
-  "seen_days": 11
+  "last_seen": "2026-12-20",
+  "seen_days": 12
  },
  "c6883e9be221c06615447b8792d9d8ba": {
   "name": "노엘 Noel",
@@ -20410,8 +20410,8 @@
    "욕안함"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-19",
-  "seen_days": 19
+  "last_seen": "2026-12-20",
+  "seen_days": 20
  },
  "d06d354816380d071a3ea98411c60bfb": {
   "name": "박시러",
@@ -22903,8 +22903,8 @@
    "허스키목소리"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-18",
-  "seen_days": 13
+  "last_seen": "2026-12-20",
+  "seen_days": 14
  },
  "b81413bfb3b30483f73db13559a0e03d": {
   "name": "귤문지",
@@ -24231,8 +24231,8 @@
    "버튜버"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-19",
-  "seen_days": 14
+  "last_seen": "2026-12-20",
+  "seen_days": 15
  },
  "ae44ff1618bd2da5e99ebada3fe919f9": {
   "name": "오선지",
@@ -27444,8 +27444,8 @@
    "중저음"
   ],
   "first_seen": "2026-10-30",
-  "last_seen": "2026-11-21",
-  "seen_days": 3
+  "last_seen": "2026-12-20",
+  "seen_days": 4
  },
  "ceb2576f6c1425508abe7c45cc4f285f": {
   "name": "검은달밤",
@@ -34142,8 +34142,8 @@
    "종겜"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-18",
-  "seen_days": 27
+  "last_seen": "2026-12-20",
+  "seen_days": 28
  },
  "2aad85c87347d0fe28445865615e26f8": {
   "name": "푸르다 PURDA",
@@ -34928,8 +34928,8 @@
    "젊탱버"
   ],
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-06",
-  "seen_days": 7
+  "last_seen": "2026-12-20",
+  "seen_days": 8
  },
  "4bcb3049a43af1f57332622935f036ae": {
   "name": "이초 2sec",
@@ -41242,8 +41242,8 @@
    "토크"
   ],
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-09",
-  "seen_days": 7
+  "last_seen": "2026-12-20",
+  "seen_days": 8
  },
  "b8067de0de6e5ac75b3ac1731da7653f": {
   "name": "유건 패브로",
@@ -41522,11 +41522,12 @@
   "tags": [
    "리액션맛집",
    "버츄얼",
-   "윈터뮤지숀"
+   "윈터뮤지숀",
+   "케이팝고인물"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-19",
-  "seen_days": 24
+  "last_seen": "2026-12-20",
+  "seen_days": 25
  },
  "ad4b5688b98c0d060841517cab6a31c9": {
   "name": "아즈가 야누",
@@ -42940,8 +42941,8 @@
    "저음"
   ],
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-19",
-  "seen_days": 24
+  "last_seen": "2026-12-20",
+  "seen_days": 25
  },
  "5414ee6e901021df945713bd65d8e1e5": {
   "name": "초해월",
@@ -51984,6 +51985,7 @@
   "followers": 325,
   "verified": false,
   "tags": [
+   "감다뒤",
    "버추얼",
    "살짝도른",
    "소리스마스",
@@ -51992,8 +51994,8 @@
    "종합게임"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-19",
-  "seen_days": 42
+  "last_seen": "2026-12-20",
+  "seen_days": 43
  },
  "f95b8bb47c03b72c558f68c484786707": {
   "name": "마토라",
@@ -52673,8 +52675,8 @@
    "파이크"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-19",
-  "seen_days": 9
+  "last_seen": "2026-12-20",
+  "seen_days": 10
  },
  "36425c279496490c326582318dbc2e62": {
   "name": "집순희연",
@@ -54764,8 +54766,8 @@
    "인디밴드"
   ],
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-18",
-  "seen_days": 11
+  "last_seen": "2026-12-20",
+  "seen_days": 12
  },
  "b39018f5139b5ebe46204ce869e82203": {
   "name": "세모s",
@@ -55260,8 +55262,8 @@
    "신입"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-13",
-  "seen_days": 5
+  "last_seen": "2026-12-20",
+  "seen_days": 6
  },
  "2f353dcff8c3d220d9fce8873d1b99e9": {
   "name": "제카군단",
@@ -58012,8 +58014,8 @@
    "해피할로윈"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-17",
-  "seen_days": 7
+  "last_seen": "2026-12-20",
+  "seen_days": 8
  },
  "45cc8d5327217119fcfcd595e227b370": {
   "name": "쭈닝owo",
@@ -61698,8 +61700,8 @@
    "우디르"
   ],
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-19",
-  "seen_days": 10
+  "last_seen": "2026-12-20",
+  "seen_days": 11
  },
  "540f38ab45664286d38922ee0f5716d1": {
   "name": "김토깽이",
@@ -62534,8 +62536,8 @@
    "스카니아"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-18",
-  "seen_days": 20
+  "last_seen": "2026-12-20",
+  "seen_days": 21
  },
  "8d4d52ebee6f5022976275abb50d9c8c": {
   "name": "ㅇ ㅣㄹㅡㅁ",
@@ -64246,8 +64248,8 @@
    "토크"
   ],
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-18",
-  "seen_days": 24
+  "last_seen": "2026-12-20",
+  "seen_days": 25
  },
  "77c8870949944401c1b52721c47a4dbb": {
   "name": "아웰 Awel",
@@ -64515,8 +64517,8 @@
    "신입"
   ],
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-19",
-  "seen_days": 7
+  "last_seen": "2026-12-20",
+  "seen_days": 8
  },
  "df182a832ef3982c1d009580eb2caa8f": {
   "name": "비니타임",
@@ -65761,6 +65763,21 @@
   "first_seen": "2026-11-03",
   "last_seen": "2026-12-20",
   "seen_days": 17
+ },
+ "8d6c661f88c52203b542d91e89634cfb": {
+  "name": "일비닌",
+  "followers": 184,
+  "verified": false,
+  "tags": [
+   "버튜버",
+   "사투리",
+   "소통",
+   "신입",
+   "유입환영"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "seen_days": 1
  },
  "4c661ab8d0e95adbf6ef314dbeb831c6": {
   "name": "모우렌",
@@ -67753,8 +67770,8 @@
    "종합게임"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-19",
-  "seen_days": 9
+  "last_seen": "2026-12-20",
+  "seen_days": 10
  },
  "ed6ac85e38aef67255fa8f4e5be692a4": {
   "name": "달백사",
@@ -71788,8 +71805,8 @@
    "버튜버"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-19",
-  "seen_days": 36
+  "last_seen": "2026-12-20",
+  "seen_days": 37
  },
  "5ed4e8689916078d1c7e9fcad7787a44": {
   "name": "새망이",
@@ -74904,8 +74921,8 @@
    "하꼬"
   ],
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-18",
-  "seen_days": 8
+  "last_seen": "2026-12-20",
+  "seen_days": 9
  },
  "ce9b575dd0bf292394ff11bc5dd04b57": {
   "name": "슈니발렌 Schneeballen",
@@ -86318,8 +86335,8 @@
    "영어"
   ],
   "first_seen": "2026-11-08",
-  "last_seen": "2026-11-08",
-  "seen_days": 1
+  "last_seen": "2026-12-20",
+  "seen_days": 2
  },
  "d59317c0cceb984c5836a62fb00ddcf2": {
   "name": "이쥬인 쇼우",
