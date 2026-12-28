@@ -321,5 +321,20 @@
    "soop": 66,
    "미상": 1
   }
+ },
+ "2026-12-28": {
+  "total_people": 654,
+  "total_channels": 1573,
+  "n_50k": 36,
+  "n_30k": 67,
+  "n_10k": 179,
+  "n_1k": 529,
+  "sum_followers": 10429953,
+  "platforms": {
+   "youtube": 217,
+   "chzzk": 366,
+   "soop": 69,
+   "미상": 2
+  }
  }
 }
